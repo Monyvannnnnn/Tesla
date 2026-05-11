@@ -4,14 +4,16 @@ import ShopHome from "./ShopHome.jsx";
 import {products} from "./data/products.js";
 import ApparelSection from "./ApparelSection.jsx";
 import ProductGrid from "./ProductGrid.jsx";
+import heroDesktopImage from "../../assets/images/shop/tesla-shop-marketing/ModelY.avif";
+import heroMobileImage from "../../assets/images/shop/tesla-shop-marketing/modelymobile.avif";
 
 
 const ShopHomePage = () => {
   return (
     <>
       <ShopHome
-        desktopImage="src/assets/images/shop/tesla-shop-marketing/ModelY.avif"
-        mobileImage="src/assets/images/shop/tesla-shop-marketing/modelymobile.avif"
+        desktopImage={heroDesktopImage}
+        mobileImage={heroMobileImage}
         alt="Model Y Roof Rack"
         title="Model Y Roof Rack"
         textColor="text-black"
