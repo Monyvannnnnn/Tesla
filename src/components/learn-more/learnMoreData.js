@@ -1,4 +1,4 @@
-import { LearnMoreData1, LearnMoreData2, LearnMoreData3, Affordability1, Affordability2, Affordability3, Connected1, Connected2, Connected3, Connected4 } from "./Icons.jsx";
+import { LearnMoreData1, LearnMoreData2, LearnMoreData3, Affordability1, Affordability2, Affordability3, Connected1, Connected2, Connected3, Connected4 } from "./icons.jsx";
 import slide1Desktop from "../../assets/images/learn-more/Model-Y-Meet-Carousel-Slide-1-Desktop.png";
 import slide1Mobile from "../../assets/images/learn-more/Model-Y-Meet-Carousel-Slide-1-Mobile.png";
 import slide2Desktop from "../../assets/images/learn-more/Model-Y-Meet-Carousel-Slide-2-Desktop.png";
